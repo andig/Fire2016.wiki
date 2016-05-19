@@ -1,5 +1,3 @@
-# Welcome to the Fire2016 wiki!
-
 ### Arduino board
 ![](https://raw.githubusercontent.com/andig/Fire2016/gh-pages/1a.JPG)
 
